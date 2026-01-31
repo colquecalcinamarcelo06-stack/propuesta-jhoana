@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De Marcelo para Jhoana</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--rosa:#fce4ec;
+--rojo:#c62828;
+--vino:#880e4f;
+--texto:#4a148c;
+}
+
+body{
+margin:0;
+background:var(--rosa);
+font-family:'Playfair Display',serif;
+color:var(--texto);
+overflow-x:hidden;
+}
+
+/* SECCIONES */
+.section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:50px 20px;
+}
+
+.container{
+max-width:520px;
+width:100%;
+background:rgba(255,255,255,.96);
+padding:45px;
+border-radius:24px;
+box-shadow:0 25px 50px rgba(0,0,0,.25);
+text-align:center;
+position:relative;
+}
+
+/* TEXTOS */
+.script{
+font-family:'Dancing Script',cursive;
+font-size:2.8rem;
+color:var(--rojo);
+}
+
+.title{
+font-size:2.4rem;
+color:var(--rojo);
+margin:20px 0;
+}
+
+.text{
+font-size:.96rem;
+line-height:1.7;
+margin:15px 0;
+}
+
+/* SEPARADORES */
+.divider{
+margin:25px auto;
+width:70px;
+height:3px;
+background:linear-gradient(to right, transparent, var(--rojo), transparent);
+}
+
+/* CAJAS */
+.box{
+background:#fff0f4;
+padding:18px;
+border-radius:18px;
+margin:18px 0;
+font-size:.9rem;
+}
+
+/* VERSÍCULOS */
+.verse{
+background:#f3e5f5;
+border-left:4px solid var(--vino);
+padding:18px;
+margin:18px 0;
+font-style:italic;
+font-size:.9rem;
+}
+
+/* RAZONES */
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:16px;
+margin-top:20px;
+}
+
+.heart{
+background:#ffe6ec;
+padding:16px;
+border-radius:20px;
+font-size:.88rem;
+}
+
+.heart span{
+display:block;
+font-weight:bold;
+color:var(--rojo);
+font-size:1.3rem;
+}
+
+/* BOTONES */
+.btn{
+width:100%;
+padding:16px;
+border:none;
+border-radius:32px;
+background:var(--rojo);
+color:white;
+font-weight:bold;
+margin-top:12px;
+cursor:pointer;
+}
+
+/* MARIPOSAS GRANDES */
+.butterfly{
+position:fixed;
+font-size:55px;
+animation:fly 20s linear infinite;
+opacity:.9;
+pointer-events:none;
+}
+
+@keyframes fly{
+0%{transform:translateY(120vh) translateX(0);}
+100%{transform:translateY(-140vh) translateX(260px);}
+}
+
+/* FLORES */
+.flower{
+position:fixed;
+font-size:48px;
+animation:fall 18s linear infinite;
+pointer-events:none;
+opacity:.85;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh) rotate(0deg);}
+100%{transform:translateY(120vh) rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- MARIPOSAS -->
+<div class="butterfly" style="left:10%;">🦋</div>
+<div class="butterfly" style="left:35%;animation-duration:24s;">🦋</div>
+<div class="butterfly" style="left:65%;animation-duration:22s;">🦋</div>
+<div class="butterfly" style="left:85%;animation-duration:26s;">🦋</div>
+
+<!-- FLORES -->
+<div class="flower" style="left:15%;">🌹</div>
+<div class="flower" style="left:45%;animation-duration:20s;">🌹</div>
+<div class="flower" style="left:75%;animation-duration:24s;">🌹</div>
+
+<!-- SECCIÓN 1 -->
+<section class="section">
+<div class="container">
+<p>De: <strong>Marcelo</strong></p>
+<p>Para: <strong>Jhoana</strong></p>
+
+<div class="divider"></div>
+
+<h2 class="script">Te escribo esto con el corazón</h2>
+
+<p class="text">
+No es solo una sorpresa, es una carta abierta.
+Un pedacito de lo que siento y de lo que quiero construir contigo.
+</p>
+
+<div class="verse">
+“Tú eres toda hermosa, amiga mía; no hay mancha en ti.”  
+<br><strong>Cantares 4:7</strong>
+</div>
+
+<p>Desliza… 💌</p>
+</div>
+</section>
+
+<!-- SECCIÓN 2 -->
+<section class="section">
+<div class="container">
+
+<h2 class="title">Lo que siento por ti</h2>
+
+<p class="text">
+Después de que el mundo hiciera su magia y los caminos se cruzaran,
+entendí que no fue casualidad.
+Hay personas que llegan suave, pero se quedan fuerte.
+</p>
+
+<div class="box">
+Quiero un San Valentín a tu lado, pero más que una fecha,
+quiero momentos reales, risas sinceras y paz compartida.
+</div>
+
+<div class="verse">
+“Muchas mujeres hicieron el bien; pero tú las superas a todas.”  
+<br><strong>Proverbios 31:29</strong>
+</div>
+
+<div class="box">🎟️ Cupón: Una cita sorpresa solo para ti</div>
+<div class="box">🎬 Cupón: Una ida al cine juntos</div>
+
+</div>
+</section>
+
+<!-- SECCIÓN 3 FINAL -->
+<section class="section">
+<div class="container">
+
+<h2 class="script">Razones que nacen del corazón</h2>
+
+<div class="grid">
+<div class="heart"><span>1</span>Tu sonrisa calma y enciende a la vez.</div>
+<div class="heart"><span>2</span>Haces que lo simple se sienta especial.</div>
+<div class="heart"><span>3</span>Contigo soy yo, sin máscaras.</div>
+<div class="heart"><span>4</span>Eres paz, risa y emoción.</div>
+</div>
+
+<div class="heart" style="margin-top:18px;">
+<span>5</span>No imagino a nadie más a mi lado este San Valentín.
+</div>
+
+<div class="divider"></div>
+
+<p class="text">
+Después de pensar, sentir y orar…
+con una sonrisa nerviosa y el corazón lleno:
+</p>
+
+<div class="verse">
+“Doy gracias a mi Dios cada vez que me acuerdo de ti.”  
+<br><strong>Filipenses 1:3</strong>
+</div>
+
+<h1 class="title">¿Quieres ser mi San Valentín?</h1>
+
+<button class="btn" onclick="celebrate()">OBVIO, LO ESTABA ESPERANDO</button>
+<button class="btn" onclick="celebrate()">¡SÍ! POR SUPUESTOOO</button>
+
+<p style="margin-top:22px;font-family:'Dancing Script';font-size:1.9rem;">
+Marcelo 💗
+</p>
+
+</div>
+</section>
+
+<script>
+function celebrate(){
+alert("Dijo que sí ❤️ Que Dios bendiga lo que empieza.");
+}
+</script>
+
+</body>
+</html>
